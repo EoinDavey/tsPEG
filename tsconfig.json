@@ -1,6 +1,8 @@
 {
   "compilerOptions": {
     "target": "ES2016",
+    "lib": ["ES2019"],
+    "types": ["node", "jest"],
     "module": "nodenext",
     "outDir": "./tsbuild",
     "rootDir": "./src",
