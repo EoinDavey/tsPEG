@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.3.5 - 2026/12/26
+
+### Changed
+
+- Internal refactoring.
+- Dependency updates (including ESLint 10, `@types/node` 26, and TypeScript 6).
+
 ## 3.3.4 - 2025/11/10
 
 ### Fixed
