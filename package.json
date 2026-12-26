@@ -6,7 +6,7 @@
     "author": "Eoin Davey <eoind@vey.ie>",
     "repository": {
         "type": "git",
-        "url": "https://github.com/EoinDavey/tsPEG.git"
+        "url": "git+https://github.com/EoinDavey/tsPEG.git"
     },
     "main": "index.js",
     "scripts": {
